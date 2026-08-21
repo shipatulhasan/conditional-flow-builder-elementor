@@ -1,0 +1,8 @@
+/* Admin styles for FlowVault submissions list */
+.cfb-flow-name { font-weight:600; color:#172b4d; }
+.cfb-modal-backdrop { position:fixed; inset:0; background:rgba(0,0,0,0.5); display:flex; align-items:center; justify-content:center; z-index:99999; }
+.cfb-modal { background:#fff; max-width:900px; width:90%; max-height:80vh; overflow:auto; border-radius:6px; box-shadow:0 10px 30px rgba(0,0,0,0.2); padding:20px; }
+.cfb-modal h2 { margin-top:0; }
+.cfb-modal table { width:100%; border-collapse:collapse; margin-top:12px; }
+.cfb-modal th, .cfb-modal td { border:1px solid #eee; padding:8px; text-align:left; }
+.cfb-modal .cfb-close { float:right; background:#eee; border:0; padding:6px 10px; cursor:pointer; }
